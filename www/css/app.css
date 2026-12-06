@@ -151,15 +151,19 @@ body {
 .case-title {
   position: absolute;
   left: 0; right: 0; bottom: 0;
-  padding: 18px 8px 6px;
-  font-size: 10.5px;
+  padding: 22px 6px 5px;
+  font-size: 10px;
   line-height: 1.25;
   color: #fff;
   text-align: center;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
-  background: linear-gradient(180deg, rgba(0,0,0,0), rgba(0,0,0,.72));
+  background: linear-gradient(180deg,
+    rgba(0,0,0,0) 0%,
+    rgba(0,0,0,.45) 55%,
+    rgba(0,0,0,.82) 100%);
+  text-shadow: 0 1px 3px rgba(0,0,0,.8);
   pointer-events: none;
 }
 /* 空柜 */

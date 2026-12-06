@@ -16,7 +16,11 @@
 
 ## 截图
 
-> 待补充：收藏柜、详情页各一张
+<p align="center">
+  <img src="docs/screenshots/shelf.jpg" width="30%" alt="收藏柜">
+  <img src="docs/screenshots/detail.jpg" width="30%" alt="专辑详情">
+  <img src="docs/screenshots/search.jpg" width="30%" alt="搜索收藏">
+</p>
 
 ## 技术栈
 
