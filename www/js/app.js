@@ -187,8 +187,8 @@
       if (!url || img.dataset.hydrated) return;
       img.dataset.hydrated = '1';
       resolvePic(url).then(function (src) {
-        if (src && img.isConnected) img.src = src;
-      });
+        if (src) { img.src = src; img.style.display = ''; }
+      }).catch(function () { img.style.visibility = 'hidden'; });
     });
   }
 
@@ -353,7 +353,8 @@
       searchResults.innerHTML = list.map(function (a) {
         var done = isCollected(a.id);
         return '<div class="result-row" data-id="' + esc(a.id) + '">' +
-          '<div class="result-thumb">' + coverHtml(a) + '</div>' +
+          '<div class="result-thumb">' + coverHtml(a) +
+            '<span class="thumb-fallback">' + esc(initials(a)) + '</span>' + '</div>' +
           '<div class="result-info">' +
             '<div class="t">' + esc(a.title) + '</div>' +
             '<div class="s">' + esc(a.artist) + (a.date ? ' · ' + esc(a.date) : '') + (a.size ? ' · ' + a.size + ' 首' : '') + '</div>' +
