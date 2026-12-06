@@ -1,0 +1,11 @@
+{
+  "appId": "com.albumbox.app",
+  "appName": "AlbumBox",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}

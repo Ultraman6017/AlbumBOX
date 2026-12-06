@@ -1,0 +1,23 @@
+# 依赖
+node_modules/
+
+# Android 构建产物
+android/.gradle/
+android/build/
+android/app/build/
+android/capacitor-cordova-android-plugins/build/
+android/app/src/main/assets/public/
+android/local.properties
+
+# 签名与密钥（绝不能提交）
+*.jks
+*.keystore
+*.p12
+keystore.properties
+.env
+.env.*
+
+# 系统文件
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AlbumBox 图标：玻璃专辑壳 + 唱片 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 专辑壳外框 -->
+    <path
+        android:pathData="M30,26 h48 a6,6 0 0 1 6,6 v44 a6,6 0 0 1 -6,6 h-48 a6,6 0 0 1 -6,-6 v-44 a6,6 0 0 1 6,-6 z"
+        android:strokeColor="#F5C451"
+        android:strokeWidth="3.5"
+        android:fillColor="#00000000" />
+
+    <!-- 唱片 -->
+    <path
+        android:pathData="M54,54 m-15,0 a15,15 0 1,0 30,0 a15,15 0 1,0 -30,0"
+        android:fillColor="#F5C451"
+        android:fillAlpha="0.28" />
+    <path
+        android:pathData="M54,54 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0"
+        android:fillColor="#F5C451" />
+
+    <!-- 高光 -->
+    <path
+        android:pathData="M30,26 h20 l-20,26 z"
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.35" />
+</vector>
