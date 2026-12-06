@@ -21,3 +21,6 @@ keystore.properties
 .DS_Store
 Thumbs.db
 *.log
+
+# Release 附件（本地打好的 APK，不入库）
+AlbumBox-*.apk
